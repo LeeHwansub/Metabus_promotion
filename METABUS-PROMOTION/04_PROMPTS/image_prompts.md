@@ -1,5 +1,7 @@
 # IMAGE PROMPTS
 
+> **V02(16컷) 실제 사용 프롬프트는 `image_prompts_v02.md`, 영상은 `video_prompts_higgsfield_C.md`.** 아래 컷별 프롬프트(IMG_*)는 v0.6(14컷) 기록이다. 공통 블록 {BUS} 는 확정 디자인(코치형)으로 갱신했다.
+
 > Shot ID는 `03_STORYBOARD/storyboard.json`과 공통 키. Negative는 `negative_prompts.md` 참조.
 > 툴: TODO (ChatGPT 이미지 생성 등) — 프롬프트는 툴 비종속 영어로 작성.
 > ⚠️ 초안. `{BLOCK}` 표기는 아래 공통 블록 문장을 그대로 붙여 넣는다.
@@ -66,9 +68,9 @@ stylized 3D young Korean race car driver, same eye shape and face shape as his r
 stylized 3D baseball fans in matching cheering jerseys, holding cheering sticks, no real team or sponsor logos
 ```
 
-**{BUS}** (확정 — 참고 이미지 기준)
+**{BUS}** (확정 — `02_CHARACTER/refs/PROP_bus.png` 코치형, 이미지 첨부 필수. 둥근 미래형 셔틀은 폐기)
 ```
-rounded futuristic shuttle bus, royal indigo body with periwinkle side highlights, glowing yellow accent lines, large side windows with warm interior light, "metaBus" logo and yellow M emblem on the side
+modern coach bus exactly like the attached bus reference, royal indigo body with a white stripe, a glowing yellow light bar across the front, warm interior light, leave the front and side panels clean with no text or logo
 ```
 
 **{MASCOT}**
