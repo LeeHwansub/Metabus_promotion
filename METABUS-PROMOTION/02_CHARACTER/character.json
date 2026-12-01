@@ -1,6 +1,6 @@
 {
-  "version": "0.5",
-  "status": "draft",
+  "version": "V02",
+  "status": "confirmed",
   "transformation_rule": "변신 과정은 보여주지 않는다. 버스에 타면 이미 변해 있고, 1인칭으로 '내 손'을 내려다보며 깨닫는다. 체험(세계)이 바뀔 때마다 모습도 바뀐다. 얼굴 핵심 특징(눈매 등)은 유지.",
   "characters": [
     {
@@ -13,7 +13,7 @@
       "occupation": "고등학교 2학년",
       "real": {
         "appearance": "어깨 길이 검은 생머리, 마른 체형, 피곤한 눈 (초안)",
-        "outfit": "교복 셔츠 또는 실내복 (확정 필요)",
+        "outfit": "교복 (확정)",
         "location": "늦은 밤, 자기 방 책상",
         "consistency_tags": [
           "18-year-old Korean high school girl",
@@ -33,22 +33,35 @@
             "id": "skier",
             "experience": "스키장",
             "shots": [
-              "S04_C01",
+              "S04_C02",
               "S05_C01"
             ],
-            "description": "스키어 — 밝은 색 스키복, 고글, 장갑, 폴"
+            "description": "라벤더 · 화이트 스키복, 헬멧, 고글, 장갑, 폴"
+          },
+          {
+            "id": "astronaut",
+            "experience": "달 MOON DRIFT",
+            "shots": [
+              "S05_C03"
+            ],
+            "description": "라벤더 · 화이트 우주복, 투명 버블 헬멧(머리카락은 헬멧 안)"
           },
           {
             "id": "cheerleader_fan",
             "experience": "야구장",
             "shots": [
-              "S05_C03"
+              "S05_C05"
             ],
-            "description": "응원단 관중 — 응원 유니폼, 응원봉"
+            "description": "흰 저지 + 네이비 트림 응원복, 응원봉"
           }
         ]
       },
-      "reference_images": []
+      "reference_images": [
+        "02_CHARACTER/refs/CHAR_01_seoyun_uniform.png",
+        "02_CHARACTER/refs/CHAR_01_seoyun_skier.png",
+        "02_CHARACTER/refs/CHAR_01_seoyun_space.png",
+        "02_CHARACTER/refs/CHAR_01_02_cheer_fan.png"
+      ]
     },
     {
       "id": "CHAR_02",
@@ -60,15 +73,16 @@
       "occupation": "회사원",
       "real": {
         "appearance": "짧고 살짝 흐트러진 검은 머리, 보통 체형, 다크서클 (초안)",
-        "outfit": "다크 네이비 정장, 풀린 넥타이, 어깨에 멘 가방 (초안)",
+        "outfit": "화이트 셔츠, 네이비 타이, 블랙 슬랙스, 사원증 (V02 확정)",
         "location": "늦은 저녁, 퇴근길 버스 정류장",
         "consistency_tags": [
           "29-year-old Korean office worker man",
           "short slightly messy black hair",
-          "dark navy suit",
-          "loosened tie",
-          "shoulder bag",
-          "dark circles"
+          "white dress shirt",
+          "navy tie",
+          "black slacks",
+          "employee ID badge",
+          "faint dark circles"
         ]
       },
       "avatar": {
@@ -82,29 +96,37 @@
             "id": "monk",
             "experience": "산사",
             "shots": [
-              "S04_C01"
+              "S04_C01",
+              "S04_C02",
+              "S05_C02"
             ],
-            "description": "스님 — 회색 승복, 삭발, 염주"
+            "description": "차콜 · 라이트 그레이 승복, 삭발, 나무 염주"
           },
           {
             "id": "racer",
             "experience": "카레이싱",
             "shots": [
-              "S05_C02"
+              "S05_C04"
             ],
-            "description": "레이서 — 레이싱 슈트, 헬멧"
+            "description": "화이트 · 블랙 · 블루 레이싱 슈트, 레이싱카 넘버 01"
           },
           {
             "id": "cheerleader_fan",
             "experience": "야구장",
             "shots": [
-              "S05_C03"
+              "S05_C05"
             ],
-            "description": "응원단 관중 — 응원 유니폼, 응원봉"
+            "description": "흰 저지 + 네이비 트림 응원복, 응원봉"
           }
         ]
       },
-      "reference_images": []
+      "reference_images": [
+        "02_CHARACTER/refs/CHAR_02_junho_office_v02.png",
+        "02_CHARACTER/refs/CHAR_02_junho_monk.png",
+        "02_CHARACTER/refs/CHAR_02_junho_racer.png",
+        "02_CHARACTER/refs/PROP_racecar.png",
+        "02_CHARACTER/refs/CHAR_01_02_cheer_fan.png"
+      ]
     },
     {
       "id": "MASCOT_01",
@@ -123,7 +145,7 @@
       "render_style": "스타일라이즈 3D (2D 일러스트 원본을 3D로 재해석)",
       "appears_in": [
         "S03_C02",
-        "S05_C03"
+        "S05_C05"
       ],
       "consistency_tags": [
         "cute cream-colored cat-like mascot",
@@ -136,7 +158,12 @@
       ],
       "reference_images": [
         "01_VISUAL/brand/metabus.png",
-        "01_VISUAL/brand/metabus2.png"
+        "01_VISUAL/brand/metabus2.png",
+        "02_CHARACTER/refs/MASCOT_01.png"
+      ],
+      "rules": [
+        "원본 디자인 유지",
+        "버스 형태로 변형 금지"
       ]
     }
   ],

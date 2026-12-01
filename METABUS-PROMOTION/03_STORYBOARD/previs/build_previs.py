@@ -5,7 +5,7 @@ metaBus 홍보영상 30초 프리비즈 생성 스크립트 (블록아웃 + 색�
   /Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup \
       -P build_previs.py -- [--render <frames_dir>] [--frames 10,100,200]
 
-- 컷 수는 ../storyboard.json 의 shots 를 기준으로 검증한다. (컷 구간은 아래 cut() 정의에 반영)
+- 컷 수는 ../storyboard_v0.6.json 의 shots 를 기준으로 검증한다(v0.6 14컷 기준). (컷 구간은 아래 cut() 정의에 반영)
 - 세트는 X축으로 떨어뜨려 배치하고, 컷마다 카메라를 타임라인 마커에 바인딩한다.
 - 결과: 같은 폴더에 previs.blend 저장. --render 지정 시 PNG 시퀀스 렌더.
 - 렌더 이미지 좌상단 스탬프에 컷 이름(마커)·시간·프레임이 찍힌다.
@@ -18,7 +18,8 @@ import sys
 from mathutils import Vector
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-STORYBOARD = os.path.join(HERE, "..", "storyboard.json")
+# v0.6(14컷) 프리비즈 전용. V02(16컷)는 previs/v02/ 스크립트를 쓴다.
+STORYBOARD = os.path.join(HERE, "..", "storyboard_v0.6.json")
 FONT_KR = "/System/Library/Fonts/Supplemental/AppleGothic.ttf"
 FPS = 24
 
